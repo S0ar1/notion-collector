@@ -1058,7 +1058,7 @@
         "start": "2025-11-24",
         "end": "2026-06-11"
       },
-      "generated_at": "2026-12-19T12:48:45.996136"
+      "generated_at": "2026-12-19T17:22:00.926996"
     }
   },
   "weekly_logs": {
@@ -1071,11 +1071,11 @@
         "start": null,
         "end": null
       },
-      "generated_at": "2026-12-19T12:48:45.996148"
+      "generated_at": "2026-12-19T17:22:00.927009"
     }
   },
   "report_metadata": {
-    "generated_at": "2026-12-19T12:48:45.996150",
+    "generated_at": "2026-12-19T17:22:00.927011",
     "report_type": "combined"
   }
 }
